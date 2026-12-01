@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Knowledge Engine",
+  "description": "AI-powered enterprise knowledge management and Retrieval-Augmented Generation (RAG) platform with hybrid BM25 and vector retrieval.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
